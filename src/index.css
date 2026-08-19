@@ -1,0 +1,250 @@
+@import "tailwindcss";
+
+/* ============================================
+   Base
+   ============================================ */
+html {
+  scroll-behavior: smooth;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background-color: #fafafa;
+  color: #111827;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+/* Hide scrollbars while retaining scroll functionality. Used by horizontally
+   scrollable carousels (banners, category rows) so the scrollbar does not
+   visually interrupt the layout. */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* ============================================
+   Route transition — subtle fade + upward drift applied to the main
+   content wrapper in Layout.jsx. Keyed on `useLocation().pathname` so
+   the animation re-runs on every route change.
+   ============================================ */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.page-fade {
+  animation: fadeIn 220ms ease-out;
+}
+
+/* ============================================
+   Skeleton shimmer — a light band travels across a neutral background,
+   feels more polished than a flat pulse.
+   ============================================ */
+@keyframes shimmer {
+  0% {
+    background-position: -400px 0;
+  }
+  100% {
+    background-position: calc(400px + 100%) 0;
+  }
+}
+.skeleton-shimmer {
+  position: relative;
+  background-color: #eeecf3;
+  background-image: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0,
+    rgba(255, 255, 255, 0.85) 40%,
+    rgba(255, 255, 255, 0) 80%
+  );
+  background-size: 400px 100%;
+  background-repeat: no-repeat;
+  animation: shimmer 1.4s linear infinite;
+}
+
+/* ============================================
+   Cart badge pop — triggered whenever the count changes so the eye
+   is drawn to the new total.
+   ============================================ */
+@keyframes badgePop {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.4);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.badge-pop {
+  animation: badgePop 380ms cubic-bezier(0.36, 0, 0.28, 1.6);
+}
+
+/* ============================================
+   Button press feedback — soft squish that reads as "tap acknowledged".
+   ============================================ */
+@keyframes buttonPress {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.94);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.button-press {
+  animation: buttonPress 220ms ease-out;
+}
+
+/* ============================================
+   Toast slide-in — bottom-center confirmation ("Added to cart").
+   ============================================ */
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateY(28px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.toast-in {
+  animation: toastIn 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ============================================
+   Live indicator dot — used next to the "delivery in X min" badge.
+   ============================================ */
+@keyframes pulseDot {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(1.35);
+  }
+}
+.pulse-dot {
+  animation: pulseDot 1.6s ease-in-out infinite;
+}
+
+/* ============================================
+   Animated gradient text — reserved for hero moments (delivery hero,
+   404 message). Kept subtle so it doesn't feel like a novelty.
+   ============================================ */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.gradient-text {
+  background-image: linear-gradient(
+    90deg,
+    #7c3aed,
+    #ec4899,
+    #f59e0b,
+    #ec4899,
+    #7c3aed
+  );
+  background-size: 300% 100%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: gradientShift 9s ease-in-out infinite;
+}
+
+/* ============================================
+   Marching-progress bar — used on OrderTrackerPage between the current
+   step and the next step to give a sense of forward motion.
+   ============================================ */
+@keyframes marchingProgress {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 24px 0;
+  }
+}
+.progress-marching {
+  background-image: linear-gradient(
+    45deg,
+    rgba(124, 58, 237, 0.6) 25%,
+    transparent 25%,
+    transparent 50%,
+    rgba(124, 58, 237, 0.6) 50%,
+    rgba(124, 58, 237, 0.6) 75%,
+    transparent 75%,
+    transparent
+  );
+  background-size: 24px 24px;
+  animation: marchingProgress 900ms linear infinite;
+}
+
+/* ============================================
+   Bounce-in — used when a discount badge or icon first mounts to draw
+   attention without being obnoxious.
+   ============================================ */
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.bounce-in {
+  animation: bounceIn 320ms cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* ============================================
+   Accessibility — respect the user's OS-level motion preference.
+   Decorative animations are removed entirely; skeleton shimmer flattens
+   to a subtle static tint.
+   ============================================ */
+@media (prefers-reduced-motion: reduce) {
+  .page-fade,
+  .badge-pop,
+  .button-press,
+  .toast-in,
+  .pulse-dot,
+  .gradient-text,
+  .progress-marching,
+  .bounce-in {
+    animation: none !important;
+  }
+  .skeleton-shimmer {
+    animation: none;
+    background-image: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

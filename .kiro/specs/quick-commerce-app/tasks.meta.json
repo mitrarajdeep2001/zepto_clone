@@ -1,0 +1,476 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Initialize Vite project with React 19 and configure Tailwind CSS 4": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158205801
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158215048
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158792696
+      }
+    ],
+    "1.2 Create directory structure and placeholder files": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158205935
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158796432
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158866256
+      }
+    ],
+    "2.1 Create product catalog data": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158205997
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158870784
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159042324
+      }
+    ],
+    "2.2 Create category, address, and banner data": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206038
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158871541
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159043142
+      }
+    ],
+    "3.1 Implement utility modules": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206096
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159047585
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159219957
+      }
+    ],
+    "4.1 Implement CartContext with useReducer": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206130
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159048377
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159220420
+      }
+    ],
+    "4.3 Implement AddressContext": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206160
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159049480
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159221554
+      }
+    ],
+    "4.4 Implement OrderContext": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206188
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159050274
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159222170
+      }
+    ],
+    "5. Checkpoint - Core foundation verification": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206216
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159235804
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159419756
+      }
+    ],
+    "6.1 Implement ProductCard and QuantityControl components": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206244
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159433221
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159700655
+      }
+    ],
+    "6.2 Implement CategoryCard and BannerCarousel components": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206278
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159434003
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159699735
+      }
+    ],
+    "6.3 Implement utility UI components": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206321
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159434952
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159698955
+      }
+    ],
+    "7.1 Implement HomePage": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206348
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159705889
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159891948
+      }
+    ],
+    "7.2 Implement CategoryPage": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206379
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159706740
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159890113
+      }
+    ],
+    "7.3 Implement ProductDetailPage": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206408
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159707575
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159892662
+      }
+    ],
+    "7.4 Implement SearchResultsPage": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206436
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159708502
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159890837
+      }
+    ],
+    "8.1 Implement CartPage": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206467
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159899676
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787160066412
+      }
+    ],
+    "8.2 Implement CheckoutPage": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206496
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159900504
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787160066126
+      }
+    ],
+    "8.3 Implement OrderTrackerPage": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206526
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159901704
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787160065261
+      }
+    ],
+    "8.4 Implement NotFoundPage": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206556
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159902215
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787160066082
+      }
+    ],
+    "9.1 Implement Layout with NavBar and BottomTabBar": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206603
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787160071236
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787160182002
+      }
+    ],
+    "9.2 Configure React Router and wire App component": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206633
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787160072114
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787160252643
+      }
+    ],
+    "10.1 Apply responsive layout and transitions": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206661
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787160257476
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787160373086
+      }
+    ],
+    "11. Final checkpoint - Full integration verification": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158206688
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787160377920
+      },
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787160573406
+      }
+    ],
+    "1. Project scaffolding and configuration": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787158866286
+      }
+    ],
+    "2. Static mock data layer": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159043183
+      }
+    ],
+    "3. Utility functions": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159219995
+      }
+    ],
+    "4. Context providers and hooks": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159222221
+      }
+    ],
+    "6. Shared UI components": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159700688
+      }
+    ],
+    "7. Page components — browsing": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787159892692
+      }
+    ],
+    "8. Page components — cart and checkout flow": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787160066446
+      }
+    ],
+    "9. Layout, navigation, and routing": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787160252687
+      }
+    ],
+    "10. Responsive design and polish": [
+      {
+        "executionId": "bb58ba1b-839e-4c60-954a-809da7573b6a",
+        "chatSessionId": "sess_c4d87274-141c-4815-99f9-dc377346ea97",
+        "timestamp": 1787160373121
+      }
+    ]
+  }
+}
